@@ -20,8 +20,8 @@ The system performs static program analysis to identify program structure, execu
 
 ## Functional Requirements
 
-1. The system shall parse source code files to construct abstract syntax trees.\n
-2. The system shall build call graphs showing function and method invocation relationships.\n
+1. The system shall parse source code files to construct abstract syntax trees.
+2. The system shall build call graphs showing function and method invocation relationships.
 3. The system shall perform program slicing to identify code segments affecting specific variables or program points.
 4. The system shall identify data flow relationships between program components.
 5. The system shall detect control flow patterns including loops, conditionals, and exception handling.
