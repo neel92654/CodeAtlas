@@ -2,6 +2,8 @@
 
 ## Problem Statement
 
+Build an AI-powered solution that helps people learn faster, work smarter, or become more productive while building or understanding technology.
+
 Developers working with unfamiliar codebases must manually trace program behavior, execution flow, and component relationships. This manual process is time-consuming, error-prone, and impedes code maintenance, debugging, and feature development.
 
 ## Target Users
@@ -18,37 +20,37 @@ The system performs static program analysis to identify program structure, execu
 
 ## Functional Requirements
 
-FR1. The system shall parse source code files to construct abstract syntax trees.
-FR2. The system shall build call graphs showing function and method invocation relationships.
-FR3. The system shall perform program slicing to identify code segments affecting specific variables or program points.
-FR4. The system shall identify data flow relationships between program components.
-FR5. The system shall detect control flow patterns including loops, conditionals, and exception handling.
-FR6. The system shall accept queries about specific functions, variables, or code locations.
-FR7. The system shall identify code segments relevant to queries using static analysis.
-FR8. The system shall determine execution paths leading to or from specified program points.
-FR9. The system shall trace data dependencies for specified variables or data structures.
-FR10. The system shall generate human-readable explanations of program structure based on static analysis results.
-FR11. The system shall summarize execution flows in natural language.
-FR12. The system shall explain the purpose and relationships of identified code components.
-FR13. The system shall adapt explanation complexity based on user-specified detail levels.
-FR14. The system shall process multiple source code files within a project directory.
-FR15. The system shall handle standard file encodings and line ending formats.
-FR16. The system shall identify and report parsing errors for malformed source code.
+1. The system shall parse source code files to construct abstract syntax trees.\n
+2. The system shall build call graphs showing function and method invocation relationships.\n
+3. The system shall perform program slicing to identify code segments affecting specific variables or program points.
+4. The system shall identify data flow relationships between program components.
+5. The system shall detect control flow patterns including loops, conditionals, and exception handling.
+6. The system shall accept queries about specific functions, variables, or code locations.
+7. The system shall identify code segments relevant to queries using static analysis.
+8. The system shall determine execution paths leading to or from specified program points.
+9. The system shall trace data dependencies for specified variables or data structures.
+10. The system shall generate human-readable explanations of program structure based on static analysis results.
+11. The system shall summarize execution flows in natural language.
+12. The system shall explain the purpose and relationships of identified code components.
+13. The system shall adapt explanation complexity based on user-specified detail levels.
+14. The system shall process multiple source code files within a project directory.
+15. The system shall handle standard file encodings and line ending formats.
+16. The system shall identify and report parsing errors for malformed source code.
 
 ## Non-Functional Requirements
 
-NFR1. Static analysis results shall be deterministic and reproducible for identical input code.
-NFR2. Call graph construction shall identify all statically determinable function calls.
-NFR3. Program slicing shall include all code segments that may affect the specified program point.
-NFR4. All analysis results shall be traceable to specific source code locations.
-NFR5. The system shall distinguish between verified static analysis results and generated explanations.
-NFR6. Generated explanations shall reference specific code elements by file and line number.
-NFR7. The system shall complete analysis of codebases up to 100,000 lines of code within 5 minutes.
-NFR8. Query response time shall not exceed 30 seconds for projects under 50,000 lines of code.
-NFR9. Memory usage shall not exceed 4GB for analysis of codebases up to 200,000 lines of code.
-NFR10. The system shall provide progress indicators for analysis operations exceeding 10 seconds.
-NFR11. Error messages shall specify the file and line number where parsing or analysis failures occur.
-NFR12. The system shall support common programming language syntax and conventions.
+1. Static analysis results shall be deterministic and reproducible for identical input code.
+2. Call graph construction shall identify all statically determinable function calls.
+3. Program slicing shall include all code segments that may affect the specified program point.
+4. All analysis results shall be traceable to specific source code locations.
+5. The system shall distinguish between verified static analysis results and generated explanations.
+6. Generated explanations shall reference specific code elements by file and line number.
+7. The system shall complete analysis of codebases up to 100,000 lines of code within 5 minutes.
+8. Query response time shall not exceed 30 seconds for projects under 50,000 lines of code.
+9. Memory usage shall not exceed 4GB for analysis of codebases up to 200,000 lines of code.
+10. The system shall provide progress indicators for analysis operations exceeding 10 seconds.
+11. Error messages shall specify the file and line number where parsing or analysis failures occur.
+12. 12. The system shall support common programming language syntax and conventions.
 
 ## Constraints and Assumptions
 
